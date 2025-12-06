@@ -1,0 +1,115 @@
+/* ============================================
+   LATEST UPLOADS MODAL STYLES
+   ============================================ */
+
+.latest-uploads-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: 1000;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 10vh;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.latest-uploads-modal.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.latest-uploads-modal-content {
+    background: var(--dark-bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    width: 90%;
+    max-width: 600px;
+    padding: 2rem;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 20px var(--glow-color-faint);
+    transform: translateY(-20px);
+    transition: transform 0.3s ease;
+}
+
+.latest-uploads-modal.active .latest-uploads-modal-content {
+    transform: translateY(0);
+}
+
+.latest-uploads-modal-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+.latest-uploads-modal-header h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-color-primary);
+    margin: 0;
+    font-size: 1.75rem;
+}
+
+.latest-uploads-modal-header p {
+    color: var(--text-color-secondary);
+    margin: 0.25rem 0 0;
+}
+
+.latest-uploads-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: var(--text-color-secondary);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.latest-uploads-close:hover {
+    color: var(--text-color-primary);
+    transform: rotate(90deg);
+}
+
+.latest-uploads-results {
+    max-height: 50vh;
+    overflow-y: auto;
+    padding-right: 10px; /* For scrollbar */
+}
+
+.latest-upload-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color-faint);
+}
+
+.latest-upload-item:last-child {
+    border-bottom: none;
+}
+
+.latest-upload-item-title {
+    font-weight: 600;
+    color: var(--text-color-primary);
+}
+
+.latest-upload-item-meta {
+    font-size: 0.85rem;
+    color: var(--text-color-secondary);
+    margin-top: 4px;
+}
+
+.no-uploads-message {
+    text-align: center;
+    padding: 2rem;
+    color: var(--text-color-secondary);
+}

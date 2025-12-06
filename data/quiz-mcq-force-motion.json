@@ -1,0 +1,188 @@
+{
+  "quizzes": [
+    {
+      "id": "force-motion",
+      "title": "Force & Motion Quiz",
+      "description": "Test your knowledge on Balanced Forces, Unbalanced Forces, and Newton's Laws of Motion",
+      "totalQuestions": 25,
+      "passingScore": 70,
+      "questions": [
+        {
+          "id": 1,
+          "question": "If the resultant of all the forces acting on a body is zero, the forces are called:",
+          "options": ["Unbalanced forces", "Balanced forces", "Frictional forces", "Gravitational forces"],
+          "correctAnswer": 1,
+          "explanation": "When the resultant (net) force on a body is zero, the forces are called balanced forces. They produce no acceleration on the object."
+        },
+        {
+          "id": 2,
+          "question": "Which of the following can be changed by a balanced force?",
+          "options": ["Speed of the object", "Direction of motion", "Shape of the object", "Velocity of the object"],
+          "correctAnswer": 2,
+          "explanation": "Balanced forces produce zero net force and hence zero acceleration. They cannot change the speed or velocity of an object. However, they can change the shape of an object (deformation) without changing its motion."
+        },
+        {
+          "id": 3,
+          "question": "To accelerate a moving object, we require:",
+          "options": ["A balanced force", "An unbalanced force", "No force", "Internal force"],
+          "correctAnswer": 1,
+          "explanation": "Acceleration is produced only by an unbalanced (net) force. According to Newton's second law, F = ma, where unbalanced force is needed to produce acceleration."
+        },
+        {
+          "id": 4,
+          "question": "In a game of tug-of-war, if the rope does not move, the forces applied are:",
+          "options": ["Unbalanced", "Balanced", "Zero", "Unequal"],
+          "correctAnswer": 1,
+          "explanation": "When the rope does not move, it means the net force on the rope is zero. This happens when both teams apply equal forces in opposite directions, resulting in balanced forces."
+        },
+        {
+          "id": 5,
+          "question": "What is the net force acting on a book lying stationary on a table?",
+          "options": ["10 N", "Equal to the weight of the book", "Zero", "Infinite"],
+          "correctAnswer": 2,
+          "explanation": "A stationary object has zero acceleration. By Newton's second law (F = ma), if acceleration is zero, then net force must also be zero. The weight of the book is balanced by the normal force from the table."
+        },
+        {
+          "id": 6,
+          "question": "If an object is moving with constant velocity, the net force on it is:",
+          "options": ["Positive", "Negative", "Zero", "Variable"],
+          "correctAnswer": 2,
+          "explanation": "Constant velocity means zero acceleration. According to Newton's second law, zero acceleration requires zero net force. This is the state of equilibrium where forces are balanced."
+        },
+        {
+          "id": 7,
+          "question": "An unbalanced force acts on an object. Which must change?",
+          "options": ["Shape", "Mass", "Speed or Direction (Velocity)", "Inertia"],
+          "correctAnswer": 2,
+          "explanation": "An unbalanced force produces acceleration, which causes a change in velocity (speed or direction). Mass and inertia are intrinsic properties that don't change due to external forces. Shape changes only with specific types of balanced forces."
+        },
+        {
+          "id": 8,
+          "question": "When we squeeze a rubber ball and the shape changes, it is due to:",
+          "options": ["Balanced forces", "Unbalanced forces", "Zero force", "Acceleration"],
+          "correctAnswer": 0,
+          "explanation": "The deformation (shape change) of the rubber ball occurs due to balanced forces. The squeezing force and the internal resistance of the ball create balanced forces that change the shape without changing the motion of the ball's center of mass."
+        },
+        {
+          "id": 9,
+          "question": "A box is pushed with 10 N but doesn't move. The friction force is:",
+          "options": ["Less than 10 N", "More than 10 N", "Exactly 10 N opposite direction", "Zero"],
+          "correctAnswer": 2,
+          "explanation": "Since the box doesn't move, the net force is zero. This means the static friction force must exactly equal and oppose the applied force of 10 N to maintain equilibrium."
+        },
+        {
+          "id": 10,
+          "question": "Forces always occur in:",
+          "options": ["Isolation", "Pairs", "Triplets", "Vacuum"],
+          "correctAnswer": 1,
+          "explanation": "According to Newton's third law, forces always occur in pairs (action-reaction pairs). If object A exerts a force on object B, then B exerts an equal and opposite force on A."
+        },
+        {
+          "id": 11,
+          "question": "Which force is needed to keep a body in uniform motion (no friction)?",
+          "options": ["Unbalanced force", "Balanced force", "No external force", "Gravitational force"],
+          "correctAnswer": 2,
+          "explanation": "According to Newton's first law, an object in motion continues in motion with constant velocity if no net force acts on it. In the absence of friction, no external force is needed to maintain uniform motion."
+        },
+        {
+          "id": 12,
+          "question": "A car engine applies a force equal to friction. The car will:",
+          "options": ["Accelerate", "Decelerate", "Move with constant velocity", "Stop"],
+          "correctAnswer": 2,
+          "explanation": "When the driving force equals the friction force, the net force on the car is zero. This results in zero acceleration, and the car moves with constant velocity."
+        },
+        {
+          "id": 13,
+          "question": "The SI unit of Force is:",
+          "options": ["kg·m/s", "Newton", "Pascal", "Joule"],
+          "correctAnswer": 1,
+          "explanation": "The SI unit of force is Newton (N), named after Isaac Newton. 1 Newton = 1 kg·m/s². Pascal is the unit of pressure, and Joule is the unit of energy."
+        },
+        {
+          "id": 14,
+          "question": "If you push a wall and it doesn't move, your force is balanced by:",
+          "options": ["Wall pushing back", "Gravity", "Floor friction", "Air pressure"],
+          "correctAnswer": 0,
+          "explanation": "When you push a wall and it doesn't move, the wall exerts an equal and opposite reaction force on you (Newton's third law). This is the balanced pair of action-reaction forces."
+        },
+        {
+          "id": 15,
+          "question": "Unbalanced forces can cause an object to:",
+          "options": ["Start moving", "Stop moving", "Change direction", "All of the above"],
+          "correctAnswer": 3,
+          "explanation": "Unbalanced forces produce acceleration, which can cause an object to start moving from rest, stop a moving object, or change its direction of motion. All these are effects of acceleration caused by unbalanced forces."
+        },
+        {
+          "id": 16,
+          "question": "Forces of 5 N and 7 N act in opposite directions. Net force =",
+          "options": ["12 N", "2 N", "35 N", "0 N"],
+          "correctAnswer": 1,
+          "explanation": "When forces act in opposite directions, we subtract them: |7 N - 5 N| = 2 N. The net force is 2 N in the direction of the larger force (7 N)."
+        },
+        {
+          "id": 17,
+          "question": "Is the force in #16 balanced or unbalanced?",
+          "options": ["Balanced", "Unbalanced", "Neither", "Both"],
+          "correctAnswer": 1,
+          "explanation": "Since the net force is 2 N (not zero), these forces are unbalanced. Unbalanced forces will cause acceleration in the direction of the net force."
+        },
+        {
+          "id": 18,
+          "question": "When an apple falls from a tree, forces are:",
+          "options": ["Balanced", "Unbalanced", "Frictional", "Magnetic"],
+          "correctAnswer": 1,
+          "explanation": "When an apple falls, gravitational force (weight) acts downward while air resistance is negligible. These forces are unbalanced, causing the apple to accelerate downward."
+        },
+        {
+          "id": 19,
+          "question": "A cyclist moves at constant speed with 50 N pedaling force. Friction =",
+          "options": ["0 N", "25 N", "50 N", "100 N"],
+          "correctAnswer": 2,
+          "explanation": "At constant speed, acceleration is zero, which means net force is zero. Therefore, friction force must equal the pedaling force of 50 N (in opposite direction) to maintain balanced forces."
+        },
+        {
+          "id": 20,
+          "question": "Which is NOT an effect of force?",
+          "options": ["Change speed", "Change shape", "Change mass", "Change direction"],
+          "correctAnswer": 2,
+          "explanation": "Forces can change speed, shape, and direction of motion. However, forces cannot change the mass of an object. Mass is an intrinsic property that remains constant regardless of applied forces."
+        },
+        {
+          "id": 21,
+          "question": "Balanced forces result in:",
+          "options": ["Zero acceleration", "Non-zero acceleration", "Change in velocity", "Momentum change"],
+          "correctAnswer": 0,
+          "explanation": "Balanced forces produce zero net force, which according to Newton's second law (F = ma) results in zero acceleration. Non-zero acceleration requires unbalanced forces."
+        },
+        {
+          "id": 22,
+          "question": "If a body is under balanced forces, is it always at rest?",
+          "options": ["Yes", "No, can move with constant velocity", "No, can accelerate", "Yes, only in vacuum"],
+          "correctAnswer": 1,
+          "explanation": "Balanced forces result in zero acceleration, but the object can be moving with constant velocity. Newton's first law states that an object in motion continues in motion if no net force acts on it."
+        },
+        {
+          "id": 23,
+          "question": "Balloon filled with air, pressure pushes equally → example of:",
+          "options": ["Unbalanced force", "Balanced force", "Gravitational force", "Friction"],
+          "correctAnswer": 1,
+          "explanation": "When air pressure inside a balloon pushes equally in all directions, the forces are balanced. The balloon maintains its shape because the forces are in equilibrium."
+        },
+        {
+          "id": 24,
+          "question": "A suitcase dropped from height is under:",
+          "options": ["Balanced forces", "Unbalanced gravitational force", "Magnetic force", "Zero force"],
+          "correctAnswer": 1,
+          "explanation": "A falling suitcase experiences gravitational force downward and negligible air resistance. These unbalanced forces cause the suitcase to accelerate downward."
+        },
+        {
+          "id": 25,
+          "question": "In a free-body diagram, equal arrows opposite direction means:",
+          "options": ["Non-equilibrium", "Free fall", "Circular motion", "Equilibrium (Balanced)"],
+          "correctAnswer": 3,
+          "explanation": "In a free-body diagram, when force arrows are equal in magnitude and opposite in direction, it represents balanced forces and equilibrium. The net force is zero and acceleration is zero."
+        }
+      ]
+    }
+  ]
+}

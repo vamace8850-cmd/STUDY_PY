@@ -1,0 +1,363 @@
+{
+  "quizzes": [
+    {
+      "id": "motion-time-class9",
+      "title": "Motion & Time Quiz",
+      "description": "Test your knowledge on Speed, Distance, Acceleration, and other concepts related to Motion and Time.",
+      "totalQuestions": 50,
+      "passingScore": 70,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which of the following is a vector quantity?",
+          "options": ["Speed", "Distance", "Displacement", "Mass"],
+          "correctAnswer": 2,
+          "explanation": "Displacement has both magnitude and direction, making it a vector quantity. Speed, distance, and mass are scalar quantities."
+        },
+        {
+          "id": 2,
+          "question": "The SI unit of acceleration is:",
+          "options": ["m/s", "m/s²", "m·s", "km/h"],
+          "correctAnswer": 1,
+          "explanation": "Acceleration is the rate of change of velocity, measured in meters per second squared (m/s²)."
+        },
+        {
+          "id": 3,
+          "question": "If an object travels equal distances in equal intervals of time, it is said to be in:",
+          "options": ["Non-uniform motion", "Uniform motion", "Circular motion", "Accelerated motion"],
+          "correctAnswer": 1,
+          "explanation": "Uniform motion is defined as covering equal distances in equal intervals of time, implying constant speed."
+        },
+        {
+          "id": 4,
+          "question": "The odometer of a car measures:",
+          "options": ["Speed", "Velocity", "Distance", "Acceleration"],
+          "correctAnswer": 2,
+          "explanation": "An odometer is an instrument used for measuring the total distance traveled by a vehicle."
+        },
+        {
+          "id": 5,
+          "question": "Which of the following can be zero for a moving body?",
+          "options": ["Average speed", "Distance traveled", "Average velocity", "Time"],
+          "correctAnswer": 2,
+          "explanation": "Average velocity can be zero if the object returns to its starting point, making the total displacement zero."
+        },
+        {
+          "id": 6,
+          "question": "The slope of a distance-time graph represents:",
+          "options": ["Acceleration", "Speed", "Displacement", "Velocity"],
+          "correctAnswer": 1,
+          "explanation": "The slope of a distance-time graph (change in distance / change in time) represents the speed of the object."
+        },
+        {
+          "id": 7,
+          "question": "The area under a velocity-time graph represents:",
+          "options": ["Acceleration", "Speed", "Displacement", "Force"],
+          "correctAnswer": 2,
+          "explanation": "The area under a velocity-time graph represents the displacement of the object."
+        },
+        {
+          "id": 8,
+          "question": "If a body starts from rest, its initial velocity (u) is:",
+          "options": ["Positive", "Negative", "Zero", "Equal to final velocity"],
+          "correctAnswer": 2,
+          "explanation": "When a body starts from rest, its initial velocity (u) is 0."
+        },
+        {
+          "id": 9,
+          "question": "Retardation is actually:",
+          "options": ["Positive acceleration", "Negative acceleration", "Zero acceleration", "Constant speed"],
+          "correctAnswer": 1,
+          "explanation": "Retardation, or deceleration, is a term for negative acceleration, which means the velocity of the object is decreasing."
+        },
+        {
+          "id": 10,
+          "question": "Which equation represents the position-time relation?",
+          "options": ["v = u + at", "2as = v² - u²", "s = ut + ½at²", "v = u - at"],
+          "correctAnswer": 2,
+          "explanation": "The equation s = ut + ½at² is the second equation of motion and represents the relationship between position (s) and time (t)."
+        },
+        {
+          "id": 11,
+          "question": "A car increases its speed from 20 km/h to 50 km/h in 10 seconds. Its acceleration is:",
+          "options": ["30 m/s²", "3 m/s²", "18 m/s²", "0.83 m/s²"],
+          "correctAnswer": 3,
+          "explanation": "Change in velocity = 50-20 = 30 km/h = 8.33 m/s. Acceleration = Δv / t = 8.33 m/s / 10 s = 0.83 m/s²."
+        },
+        {
+          "id": 12,
+          "question": "In uniform circular motion, the direction of velocity:",
+          "options": ["Remains constant", "Changes continuously", "Is towards the center", "Is away from the center"],
+          "correctAnswer": 1,
+          "explanation": "In uniform circular motion, the speed is constant, but the direction of velocity is always changing as it is tangent to the circular path."
+        },
+        {
+          "id": 13,
+          "question": "A stone is thrown vertically upward. At the highest point, its velocity is:",
+          "options": ["Maximum", "Minimum", "Zero", "9.8 m/s"],
+          "correctAnswer": 2,
+          "explanation": "At the highest point of its trajectory, the stone momentarily stops before changing direction, so its velocity is zero."
+        },
+        {
+          "id": 14,
+          "question": "What does the slope of a velocity-time graph represent?",
+          "options": ["Distance", "Displacement", "Acceleration", "Speed"],
+          "correctAnswer": 2,
+          "explanation": "The slope of a velocity-time graph (change in velocity / change in time) represents acceleration."
+        },
+        {
+          "id": 15,
+          "question": "If the displacement of an object is proportional to the square of time, then the object moves with:",
+          "options": ["Uniform velocity", "Uniform acceleration", "Increasing acceleration", "Decreasing acceleration"],
+          "correctAnswer": 1,
+          "explanation": "This relationship (s ∝ t²) is characteristic of motion with uniform acceleration, as seen in the equation s = ut + ½at²."
+        },
+        {
+          "id": 16,
+          "question": "An athlete completes one round of a circular track of diameter 200m in 40s. What will be the distance covered at the end of 2 minutes 20 seconds?",
+          "options": ["2200 m", "220 m", "660 m", "700 m"],
+          "correctAnswer": 0,
+          "explanation": "Total time = 140s. Rounds = 140/40 = 3.5. Distance = 3.5 * (π * d) = 3.5 * (3.14 * 200) ≈ 2200 m."
+        },
+        {
+          "id": 17,
+          "question": "In the above question (Q16), what will be the displacement?",
+          "options": ["Zero", "200 m", "2200 m", "100 m"],
+          "correctAnswer": 1,
+          "explanation": "After 3.5 rounds, the athlete is at the point diametrically opposite to the start. The displacement is the diameter of the track, which is 200 m."
+        },
+        {
+          "id": 18,
+          "question": "18 km/h is equal to:",
+          "options": ["10 m/s", "5 m/s", "18 m/s", "15 m/s"],
+          "correctAnswer": 1,
+          "explanation": "To convert km/h to m/s, multiply by 5/18. So, 18 * (5/18) = 5 m/s."
+        },
+        {
+          "id": 19,
+          "question": "Negative acceleration is also known as:",
+          "options": ["Relaxation", "Retardation", "Escalation", "Gliding"],
+          "correctAnswer": 1,
+          "explanation": "Negative acceleration is commonly known as retardation or deceleration."
+        },
+        {
+          "id": 20,
+          "question": "A free-falling body has a constant:",
+          "options": ["Speed", "Velocity", "Acceleration", "Force"],
+          "correctAnswer": 2,
+          "explanation": "A body in free fall experiences a constant downward acceleration due to gravity (g ≈ 9.8 m/s²), ignoring air resistance."
+        },
+        {
+          "id": 21,
+          "question": "Rate of change of displacement is called:",
+          "options": ["Speed", "Deceleration", "Acceleration", "Velocity"],
+          "correctAnswer": 3,
+          "explanation": "Velocity is defined as the rate of change of displacement with respect to time."
+        },
+        {
+          "id": 22,
+          "question": "If a car travels 30 km in the first hour and 30 km in the second hour, the car is moving with:",
+          "options": ["Uniform velocity", "Uniform speed", "Non-uniform speed", "Zero acceleration"],
+          "correctAnswer": 1,
+          "explanation": "The car covers equal distances in equal intervals of time, so it has a uniform speed. We cannot be sure about uniform velocity without knowing if the direction is constant."
+        },
+        {
+          "id": 23,
+          "question": "The numerical ratio of displacement to distance for a moving object is:",
+          "options": ["Always less than 1", "Always equal to 1", "Always more than 1", "Equal to or less than 1"],
+          "correctAnswer": 3,
+          "explanation": "Displacement is the shortest path and can never be greater than the distance. The ratio is 1 for straight-line motion and less than 1 otherwise."
+        },
+        {
+          "id": 24,
+          "question": "Which of the following is true for a body moving with uniform velocity?",
+          "options": ["Its motion is accelerated", "Its acceleration is zero", "Its velocity changes", "Its speed changes"],
+          "correctAnswer": 1,
+          "explanation": "Uniform velocity means the velocity is constant. If velocity does not change, the acceleration is zero."
+        },
+        {
+          "id": 25,
+          "question": "A particle is moving in a circular path of radius r. The displacement after half a circle would be:",
+          "options": ["Zero", "πr", "2r", "2πr"],
+          "correctAnswer": 2,
+          "explanation": "After half a circle, the particle is at the diametrically opposite point. The displacement is the straight-line distance between the start and end points, which is the diameter (2r)."
+        },
+        {
+          "id": 26,
+          "question": "The equation v² - u² = 2as represents the relation between:",
+          "options": ["Position and Time", "Velocity and Time", "Position and Velocity", "Velocity and Momentum"],
+          "correctAnswer": 2,
+          "explanation": "This is the third equation of motion, which relates the final velocity (v), initial velocity (u), acceleration (a), and displacement (s), hence it's a position-velocity relation."
+        },
+        {
+          "id": 27,
+          "question": "An object travels 16m in 4s and then another 16m in 2s. The average speed is:",
+          "options": ["5.33 m/s", "4 m/s", "8 m/s", "16 m/s"],
+          "correctAnswer": 0,
+          "explanation": "Average speed = Total Distance / Total Time. Total distance = 16m + 16m = 32m. Total time = 4s + 2s = 6s. Average speed = 32/6 ≈ 5.33 m/s."
+        },
+        {
+          "id": 28,
+          "question": "Speed is a ________ quantity.",
+          "options": ["Vector", "Scalar", "Both", "None"],
+          "correctAnswer": 1,
+          "explanation": "Speed has only magnitude and no direction, which makes it a scalar quantity."
+        },
+        {
+          "id": 29,
+          "question": "If the v-t graph is a straight line parallel to the time axis, then:",
+          "options": ["Body is at rest", "Body is moving with uniform velocity", "Body is moving with uniform acceleration", "Body is moving with non-uniform velocity"],
+          "correctAnswer": 1,
+          "explanation": "A horizontal line on a velocity-time graph indicates that the velocity is constant, meaning the body is moving with uniform velocity."
+        },
+        {
+          "id": 30,
+          "question": "The speedometer of a car measures:",
+          "options": ["Average speed", "Instantaneous speed", "Average velocity", "Instantaneous velocity"],
+          "correctAnswer": 1,
+          "explanation": "A speedometer shows the speed of the vehicle at a particular instant in time, which is the instantaneous speed."
+        },
+        {
+          "id": 31,
+          "question": "Acceleration is a vector quantity, which indicates that its value:",
+          "options": ["Is always negative", "Is always positive", "Is zero", "Can be positive, negative or zero"],
+          "correctAnswer": 3,
+          "explanation": "As a vector, acceleration has direction. It can be positive (speeding up), negative (slowing down), or zero (constant velocity)."
+        },
+        {
+          "id": 32,
+          "question": "When a body moves uniformly along the circle, then:",
+          "options": ["Its velocity changes but speed remains the same", "Its speed changes but velocity remains the same", "Both speed and velocity change", "Both speed and velocity remain the same"],
+          "correctAnswer": 0,
+          "explanation": "In uniform circular motion, the speed is constant, but the direction of motion is continuously changing, so the velocity (a vector) changes."
+        },
+        {
+          "id": 33,
+          "question": "Which of the following graphs is not possible?",
+          "options": ["A distance-time graph parallel to the distance axis", "A distance-time graph parallel to the time axis", "A velocity-time graph parallel to the time axis", "A straight line distance-time graph"],
+          "correctAnswer": 0,
+          "explanation": "A line parallel to the distance axis on a distance-time graph would imply that the object is at multiple locations at the same instant in time, which is physically impossible."
+        },
+        {
+          "id": 34,
+          "question": "A body is thrown vertically upwards with velocity u, the greatest height h to which it will rise is:",
+          "options": ["u/g", "u²/2g", "u²/g", "u/2g"],
+          "correctAnswer": 1,
+          "explanation": "Using the equation v² = u² + 2as, where v=0 at max height and a=-g, we get 0 = u² - 2gh, which gives h = u²/2g."
+        },
+        {
+          "id": 35,
+          "question": "If the acceleration of a body is zero, then the velocity-time graph is:",
+          "options": ["A straight line passing through origin", "A straight line parallel to the time axis", "A curved line", "A straight line parallel to the velocity axis"],
+          "correctAnswer": 1,
+          "explanation": "Zero acceleration means constant velocity. A constant value on the y-axis (velocity) results in a horizontal line parallel to the x-axis (time)."
+        },
+        {
+          "id": 36,
+          "question": "A train starting from rest attains a velocity of 72 km/h in 5 minutes. Assuming uniform acceleration, the distance traveled is:",
+          "options": ["1 km", "2 km", "3 km", "4 km"],
+          "correctAnswer": 2,
+          "explanation": "u=0, v=72 km/h = 20 m/s, t=5 min = 300 s. Using s = (u+v)/2 * t, s = (0+20)/2 * 300 = 10 * 300 = 3000 m = 3 km."
+        },
+        {
+          "id": 37,
+          "question": "The path length traveled by a body in a given time interval is known as:",
+          "options": ["Distance", "Velocity", "Acceleration", "Momentum"],
+          "correctAnswer": 0,
+          "explanation": "Distance is the total length of the path covered by an object, regardless of direction."
+        },
+        {
+          "id": 38,
+          "question": "Which of the following situations is possible?",
+          "options": ["An object can have acceleration, but constant velocity", "The velocity of an object can be zero, but acceleration is not zero", "Distance and the magnitude of displacement are equal in circular motion", "Average speed is zero, but average velocity is not zero"],
+          "correctAnswer": 1,
+          "explanation": "When a ball is thrown upwards, its velocity is momentarily zero at the highest point, but it is still accelerating downwards due to gravity."
+        },
+        {
+          "id": 39,
+          "question": "Centripetal acceleration acts:",
+          "options": ["Away from the center", "Towards the center", "Along the tangent", "Parallel to the velocity"],
+          "correctAnswer": 1,
+          "explanation": "Centripetal acceleration is the acceleration that causes an object to move in a circle, and it is always directed towards the center of the circle."
+        },
+        {
+          "id": 40,
+          "question": "A car travels from A to B at a speed of 40 km/h and returns to A at a speed of 60 km/h. The average speed is:",
+          "options": ["50 km/h", "48 km/h", "0 km/h", "60 km/h"],
+          "correctAnswer": 1,
+          "explanation": "Average speed for a round trip is given by the formula 2v₁v₂ / (v₁ + v₂). So, (2 * 40 * 60) / (40 + 60) = 4800 / 100 = 48 km/h."
+        },
+        {
+          "id": 41,
+          "question": "The slope of a velocity-time graph gives:",
+          "options": ["The distance", "The displacement", "The acceleration", "The speed"],
+          "correctAnswer": 2,
+          "explanation": "The slope of a velocity-time graph represents the rate of change of velocity, which is acceleration."
+        },
+        {
+          "id": 42,
+          "question": "A body covers unequal distances in equal intervals of time. It is said to be in:",
+          "options": ["Uniform motion", "Linear motion", "Non-uniform motion", "Equilibrium"],
+          "correctAnswer": 2,
+          "explanation": "Covering unequal distances in equal time intervals means the speed is changing, which is the definition of non-uniform motion."
+        },
+        {
+          "id": 43,
+          "question": "Which quantity remains constant in uniform circular motion?",
+          "options": ["Velocity", "Acceleration", "Speed", "Displacement"],
+          "correctAnswer": 2,
+          "explanation": "In uniform circular motion, the object's speed (the magnitude of its velocity) remains constant, while its velocity and acceleration vectors are continuously changing direction."
+        },
+        {
+          "id": 44,
+          "question": "Force is needed to:",
+          "options": ["Change the state of motion", "Keep a body in uniform motion", "Keep the body at rest", "None of the above"],
+          "correctAnswer": 0,
+          "explanation": "According to Newton's First Law, a net force is required to change an object's state of motion (i.e., to accelerate it)."
+        },
+        {
+          "id": 45,
+          "question": "If a car moves with a uniform velocity of 40 m/s for 10 seconds, the acceleration is:",
+          "options": ["4 m/s²", "400 m/s²", "0 m/s²", "10 m/s²"],
+          "correctAnswer": 2,
+          "explanation": "Uniform velocity means the velocity is not changing. Therefore, the acceleration is 0 m/s²."
+        },
+        {
+          "id": 46,
+          "question": "A graph between speed and time is plotted. The area under the curve denotes:",
+          "options": ["Distance", "Acceleration", "Velocity", "Time"],
+          "correctAnswer": 0,
+          "explanation": "The area under a speed-time (or velocity-time) graph represents the distance traveled."
+        },
+        {
+          "id": 47,
+          "question": "Convert 36 km/h into m/s:",
+          "options": ["10 m/s", "20 m/s", "12.96 m/s", "360 m/s"],
+          "correctAnswer": 0,
+          "explanation": "To convert km/h to m/s, multiply by 5/18. 36 * (5/18) = 2 * 5 = 10 m/s."
+        },
+        {
+          "id": 48,
+          "question": "Can displacement be greater than distance?",
+          "options": ["Yes", "No", "Sometimes", "Depends on the unit"],
+          "correctAnswer": 1,
+          "explanation": "No, displacement is the shortest path between two points and can never be greater than the actual distance traveled. It can be equal to or less than the distance."
+        },
+        {
+          "id": 49,
+          "question": "An object starts with an initial velocity 'u' and accelerates at 'a' for time 't'. The final velocity 'v' is given by:",
+          "options": ["v = u - at", "v = u + at", "v = at - u", "v = u/t + a"],
+          "correctAnswer": 1,
+          "explanation": "This is the first equation of motion: v = u + at, which relates final velocity, initial velocity, acceleration, and time."
+        },
+        {
+          "id": 50,
+          "question": "What determines the nature of the path followed by the particle?",
+          "options": ["Speed", "Velocity", "Acceleration", "None of these"],
+          "correctAnswer": 2,
+          "explanation": "Acceleration, which is caused by a net force, determines how the velocity of a particle changes, thus defining the nature of its path (e.g., straight line, parabola, circle)."
+        }
+      ]
+    }
+  ]
+}
